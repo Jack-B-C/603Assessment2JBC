@@ -1,0 +1,59 @@
+﻿@page
+@model _603Assessment2JBC.Pages.Orders.EditModel
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>Order</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Order.OrderId" />
+            <div class="form-group">
+                
+                <label>Date Ordered</label>
+                <input asp-for="Order.OrderDate" class="form-control" />
+                <span asp-validation-for="Order.OrderDate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                
+                <label>Date Shipped</label>
+                <input asp-for="Order.ShippedDate" class="form-control" />
+                <span asp-validation-for="Order.ShippedDate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                
+                <label>Customers ID</label>
+                <input asp-for="Order.CustomerId" class="form-control" />
+                <span asp-validation-for="Order.CustomerId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                
+                <label>Stock ID</label>
+                <input asp-for="Order.StockId" class="form-control" />
+                <span asp-validation-for="Order.StockId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label>Staff ID</label>
+                <input asp-for="Order.StaffId" class="form-control" />
+                <span asp-validation-for="Order.StaffId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="./Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

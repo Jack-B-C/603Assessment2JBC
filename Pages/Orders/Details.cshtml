@@ -1,0 +1,49 @@
+﻿@page
+@model _603Assessment2JBC.Pages.Orders.DetailsModel
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>Order</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            Ordered date
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Order.OrderDate)
+        </dd>
+        <dt class="col-sm-2">
+            Shipped Date
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Order.ShippedDate)
+        </dd>
+        <dt class="col-sm-2">
+            Customer ID
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Order.CustomerId)
+        </dd>
+        <dt class="col-sm-2">
+           Stock ID
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Order.StockId)
+        </dd>
+        <dt class="col-sm-2">
+          Staff ID
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Order.StaffId)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-id="@Model.Order.OrderId">Edit</a> |
+    <a asp-page="./Index">Back to List</a>
+</div>
